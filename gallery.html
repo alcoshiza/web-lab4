@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Космічна галерея планетарію «ОРІОН»: планети, туманності, зоряні скупчення та чорна діра — з фільтром за категоріями.">
+    <meta name="theme-color" content="#050714">
+    <title>Космічна галерея — Планетарій «ОРІОН»</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050714'/%3E%3Cpath d='M16 4l3.3 8.7L28 16l-8.7 3.3L16 28l-3.3-8.7L4 16l8.7-3.3L16 4z' fill='%2367e8f9'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a class="logo" href="index.html" aria-label="Планетарій ОРІОН — на головну">
+                <span class="logo-mark">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M12 1.8l2.5 7.7 7.7 2.5-7.7 2.5L12 22.2l-2.5-7.7L1.8 12l7.7-2.5L12 1.8z" fill="#67e8f9"/>
+                        <circle cx="18.6" cy="5.4" r="1.5" fill="#fbbf24"/>
+                    </svg>
+                </span>
+                <span class="logo-text">ОРІОН<small>планетарій</small></span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-label="Відкрити меню" aria-controls="mainNav" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav" aria-label="Головна навігація">
+                <ul class="nav-list" id="mainNav">
+                    <li><a class="nav-link" href="index.html">Головна</a></li>
+                    <li><a class="nav-link" href="index.html#sessions">Сеанси</a></li>
+                    <li><a class="nav-link is-active" href="gallery.html" aria-current="page">Галерея</a></li>
+                    <li><a class="nav-link" href="contacts.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero" aria-labelledby="galleryTitle">
+            <div class="container">
+                <span class="eyebrow">Космічна галерея</span>
+                <h1 id="galleryTitle">Всесвіт у <span class="gradient-text">деталях</span></h1>
+                <p class="lead">
+                    Вісім об’єктів, які варто побачити під куполом планетарію. Оберіть категорію, щоб відфільтрувати
+                    галерею, та натисніть на картку — розповімо цікавий факт про кожен об’єкт.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-tight" aria-labelledby="galleryGridTitle">
+            <div class="container">
+                <h2 id="galleryGridTitle" class="sr-only">Об’єкти галереї</h2>
+
+                <div class="filter-bar" role="group" aria-label="Фільтр об’єктів галереї">
+                    <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">Усі об’єкти</button>
+                    <button class="filter-btn" type="button" data-filter="planets" aria-pressed="false">Планети й супутники</button>
+                    <button class="filter-btn" type="button" data-filter="nebula" aria-pressed="false">Туманності та сяйво</button>
+                    <button class="filter-btn" type="button" data-filter="stars" aria-pressed="false">Зорі та чорні діри</button>
+                </div>
+
+                <p class="gallery-count" aria-live="polite">
+                    Показано <strong data-gallery-count>8</strong> із 8 об’єктів
+                </p>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <article class="space-card" data-category="planets" data-category-label="Планети й супутники"
+                             data-art="art-saturn" data-title="Сатурн"
+                             data-desc="Шоста планета від Сонця та володар найпомітніших кілець. Вони складаються з мільярдів крижаних і кам’яних частинок, а щільність самого Сатурна менша за щільність води."
+                             data-fact="Цікавий факт: доба на Сатурні триває лише близько 10 годин 42 хвилини."
+                             tabindex="0" role="button" aria-label="Відкрити опис: Сатурн">
+                        <div class="art art-saturn" aria-hidden="true"></div>
+                        <h3>Сатурн</h3>
+                        <p>Володар кілець із крижаних частинок</p>
+                        <span class="card-more">Детальніше →</span>
+                    </article>
+
+                    <article class="space-card" data-category="planets" data-category-label="Планети й супутники"
+                             data-art="art-jupiter" data-title="Юпітер"
+                             data-desc="Найбільша планета Сонячної системи: її маса у 2,5 раза перевищує масу всіх інших планет разом. Велика Червона Пляма — гігантський шторм, який спостерігають уже понад 350 років."
+                             data-fact="Цікавий факт: Юпітер робить повний оберт навколо осі менш ніж за 10 годин."
+                             tabindex="0" role="button" aria-label="Відкрити опис: Юпітер">
+                        <div class="art art-jupiter" aria-hidden="true"></div>
+                        <h3>Юпітер</h3>
+                        <p>Газовий гігант із Великою Червоною Плямою</p>
+                        <span class="card-more">Детальніше →</span>
+                    </article>
+
+                    <article class="space-card" data-category="planets" data-category-label="Планети й супутники"
+                             data-art="art-mars" data-title="Марс"
+                             data-desc="Холодна пустельна планета, поверхня якої вкрита оксидами заліза. Саме тут розташований Олімп — найвищий вулкан Сонячної системи заввишки близько 22 кілометрів."
+                             data-fact="Цікавий факт: один марсіанський день (сол) триває 24 години 39 хвилин."
+                             tabindex="0" role="button" aria-label="Відкрити опис: Марс">
+                        <div class="art art-mars" aria-hidden="true"></div>
+                        <h3>Марс</h3>
+                        <p>Червона планета з найвищим вулканом</p>
+                        <span class="card-more">Детальніше →</span>
+                    </article>
+
+                    <article class="space-card" data-category="planets" data-category-label="Планети й супутники"
+                             data-art="art-moon" data-title="Місяць"
+                             data-desc="Найближчий до нас супутник і єдине небесне тіло, на якому побувала людина. Місяць стабілізує нахил земної осі та спричиняє припливи й відпливи."
+                             data-fact="Цікавий факт: Місяць віддаляється від Землі приблизно на 3,8 сантиметра щороку."
+                             tabindex="0" role="button" aria-label="Відкрити опис: Місяць">
+                        <div class="art art-moon" aria-hidden="true"></div>
+                        <h3>Місяць</h3>
+                        <p>Найближчий супутник Землі</p>
+                        <span class="card-more">Детальніше →</span>
+                    </article>
+
+                    <article class="space-card" data-category="nebula" data-category-label="Туманності та сяйво"
+                             data-art="art-nebula" data-title="Туманність Оріона"
+                             data-desc="Одна з найяскравіших туманностей нічного неба, розташована в сузір’ї Оріона. Це справжній зоряний розплідник: усередині газ і пил стискаються, народжуючи нові зорі."
+                             data-fact="Цікавий факт: Туманність Оріона можна побачити навіть неозброєним оком."
+                             tabindex="0" role="button" aria-label="Відкрити опис: Туманність Оріона">
+                        <div class="art art-nebula" aria-hidden="true"></div>
+                        <h3>Туманність Оріона</h3>
+                        <p>Зоряний розплідник у сузір’ї Оріона</p>
+                        <span class="card-more">Детальніше →</span>
+                    </article>
+
+                    <article class="space-card" data-category="nebula" data-category-label="Туманності та сяйво"
+                             data-art="art-aurora" data-title="Полярне сяйво"
+                             data-desc="Заряджені частинки сонячного вітру потрапляють у магнітосферу Землі та збуджують атоми кисню й азоту. Так у високих широтах спалахують зелені, фіолетові та червоні сяйва."
+                             data-fact="Цікавий факт: полярні сяйва бувають і на інших планетах, зокрема на Юпітері та Сатурні."
+                             tabindex="0" role="button" aria-label="Відкрити опис: Полярне сяйво">
+                        <div class="art art-aurora" aria-hidden="true"></div>
+                        <h3>Полярне сяйво</h3>
+                        <p>Танець зеленого й фіолетового світла</p>
+                        <span class="card-more">Детальніше →</span>
+                    </article>
+
+                    <article class="space-card" data-category="stars" data-category-label="Зорі та чорні діри"
+                             data-art="art-stars" data-title="Плеяди"
+                             data-desc="Молоде розсіяне зоряне скупчення в сузір’ї Тельця, відоме ще з античності. Воно складається з понад тисячі зір, народжених приблизно 100 мільйонів років тому."
+                             data-fact="Цікавий факт: в Україні Плеяди здавна називають Стожарами або Сімома сестрами."
+                             tabindex="0" role="button" aria-label="Відкрити опис: Плеяди">
+                        <div class="art art-stars" aria-hidden="true"></div>
+                        <h3>Плеяди</h3>
+                        <p>Молоде зоряне скупчення в Тельці</p>
+                        <span class="card-more">Детальніше →</span>
+                    </article>
+
+                    <article class="space-card" data-category="stars" data-category-label="Зорі та чорні діри"
+                             data-art="art-blackhole" data-title="Стрілець A*"
+                             data-desc="Надмасивна чорна діра в центрі Чумацького Шляху масою близько 4,3 мільйона мас Сонця. Її існування підтвердили, спостерігаючи рух зір навколо центра Галактики."
+                             data-fact="Цікавий факт: Стрілець A* розташована за 26 тисяч світлових років від Землі."
+                             tabindex="0" role="button" aria-label="Відкрити опис: Стрілець A*">
+                        <div class="art art-blackhole" aria-hidden="true"></div>
+                        <h3>Стрілець A*</h3>
+                        <p>Надмасивна чорна діра в центрі Галактики</p>
+                        <span class="card-more">Детальніше →</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-tight" aria-labelledby="galleryCtaTitle">
+            <div class="container">
+                <div class="cta-band reveal">
+                    <div>
+                        <h2 id="galleryCtaTitle">Хочете побачити це на власні очі?</h2>
+                        <p>У планетарії ці об’єкти оживають на куполі 360°. Оберіть сеанс і пориньте у космос разом із нами.</p>
+                    </div>
+                    <a class="btn btn-primary" href="contacts.html#booking">Забронювати сеанс</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Модальне вікно для детального перегляду -->
+    <div class="modal" id="spaceModal" aria-hidden="true">
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" type="button" aria-label="Закрити вікно">&times;</button>
+            <div class="modal-art art" id="modalArt" aria-hidden="true"></div>
+            <div class="modal-body">
+                <span class="modal-category" id="modalCategory"></span>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDesc"></p>
+                <p class="modal-fact" id="modalFact"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Планетарій «ОРІОН»</h3>
+                    <p>Місце, де наука зустрічається з дивом. Понад 12 авторських програм, купольний екран 4K і справжнє зоряне небо під дахом.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Навігація</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="index.html#sessions">Сеанси</a></li>
+                        <li><a href="gallery.html">Космічна галерея</a></li>
+                        <li><a href="contacts.html">Контакти</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакти</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+380432500404">+380 43 250-04-04</a></li>
+                        <li><a href="mailto:hello@orion.planetarium.ua">hello@orion.planetarium.ua</a></li>
+                        <li>Вінниця, вул. Соборна, 42</li>
+                        <li>Щодня з 09:00 до 21:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span data-year>2026</span> Планетарій «ОРІОН». Навчальний проєкт з веб-технологій.</p>
+                <p>Зроблено з любов’ю до космосу та CSS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
